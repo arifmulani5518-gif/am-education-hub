@@ -1,0 +1,85 @@
+{
+  "theme_and_archetype": {
+    "theme": "Light",
+    "archetype": "Archetype 4 (Swiss/Academic Authority) modified for Luxury",
+    "description": "A premium, professional coaching institute design. It leverages an earthy yet luxurious brown/gold palette to establish trust, authority, and high-quality education. The design avoids 'boring brochure' templates by using generous spacing, subtle glassmorphism, bento grids, and dynamic scrolling animations."
+  },
+  "colors": {
+    "primary": "#6F4E37",
+    "primary_dark": "#4E342E",
+    "primary_light": "#A67C52",
+    "accent_gold": "#D4AF37",
+    "background_white": "#FFFFFF",
+    "section_cream": "#F8F5F2",
+    "text_main": "#2A1E18",
+    "text_muted": "#5C4A3D",
+    "border_color": "#E5D9CE"
+  },
+  "typography": {
+    "font_family": "Poppins, sans-serif",
+    "import_url": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-primary_dark",
+    "h2": "text-3xl sm:text-4xl font-bold tracking-tight text-primary_dark",
+    "h3": "text-2xl sm:text-3xl font-semibold text-primary",
+    "body": "text-base text-text_main leading-relaxed font-normal",
+    "buttons": "text-sm sm:text-base font-semibold tracking-wide uppercase"
+  },
+  "layout": {
+    "spacing_philosophy": "Generous spacing. Use py-20 to py-24 for main sections. Use gap-8 to gap-12 for grids.",
+    "grid_system": "Use CSS Grid (Bento style) for Features and Courses. Avoid equal boxes if possible; mix spans.",
+    "cards": "Rounded corners (rounded-2xl), soft ambient shadows (shadow-lg), subtle borders (border border-border_color/50).",
+    "glassmorphism": "For sticky navbar: bg-white/80 backdrop-blur-xl border-b border-border_color. For overlay cards on images: bg-white/90 backdrop-blur-md."
+  },
+  "components": {
+    "navbar": "Sticky at top with z-50. Glassmorphism effect. Includes Logo, Nav Links, and a distinct CTA button. Scroll-aware: changes shadow on scroll.",
+    "hero": "Relative container. Background image with an overlay (bg-primary_dark/70 or gradient to transparent). Large typography. Animated counters (students, courses, etc.) in a floating glass card at the bottom of the hero.",
+    "buttons": "Primary Button: bg-primary text-white hover:bg-accent_gold transition-colors duration-300 rounded-full px-8 py-3. Secondary: border-2 border-primary text-primary hover:bg-primary hover:text-white rounded-full px-8 py-3.",
+    "cards": "Course/Exam Cards: Cream background, primary text, gold icon. On hover, translate-y up slightly (-translate-y-2) and ring-2 ring-accent_gold.",
+    "icons": "Use 'react-icons/fa' (Font Awesome) as requested by user. Map icon sizes appropriately (e.g., text-3xl for card icons)."
+  },
+  "animations": {
+    "scroll": "Use AOS (Animate On Scroll) for fade-up, fade-right effects on sections.",
+    "interactions": "Smooth transition (duration-300) on all hover states. Golden hover effects on links and cards.",
+    "counters": "Use 'react-countup' or Framer Motion for the statistics in the hero/about section."
+  },
+  "pages_and_sections": {
+    "home": ["Hero with Banner & Stats", "Spoken English Highlight", "Why Choose Us", "Testimonials Slider"],
+    "courses": ["School Courses (CBSE/SSC/Semi English with dropdowns)", "Competitive Exams (NEET/JEE/UPSC/MPSC)"],
+    "languages": ["Cards with country flags (Arabic, French, German, Chinese, Russian, Japanese, Marathi)"],
+    "it_courses": ["Cards for C, C++, Java, HTML, CSS, JavaScript"],
+    "about": ["Institute history, vision, and mission with animated counters"],
+    "faculty": ["Grid of faculty profile cards with image, name, subject, and experience"],
+    "gallery": ["Masonry or grid layout with a Lightbox feature for images"],
+    "contact": ["Contact form, FAQ accordion, Google Maps embed, Contact details"]
+  },
+  "images": {
+    "hero_banner": [
+      {"url": "https://images.pexels.com/photos/9159076/pexels-photo-9159076.jpeg", "description": "Diverse students in a modern library"},
+      {"url": "https://images.pexels.com/photos/9159042/pexels-photo-9159042.jpeg", "description": "Classroom interactive learning"}
+    ],
+    "faculty": [
+      {"url": "https://images.pexels.com/photos/7156144/pexels-photo-7156144.jpeg", "description": "Professional female teacher"},
+      {"url": "https://images.pexels.com/photos/5306480/pexels-photo-5306480.jpeg", "description": "Teacher with tablet"}
+    ],
+    "it_courses": [
+      {"url": "https://images.pexels.com/photos/10638070/pexels-photo-10638070.jpeg", "description": "Computer lab"},
+      {"url": "https://images.pexels.com/photos/9158772/pexels-photo-9158772.jpeg", "description": "Student coding"}
+    ],
+    "general_education": [
+      {"url": "https://images.pexels.com/photos/256455/pexels-photo-256455.jpeg", "description": "Books and graduation (fallback)"},
+      {"url": "https://images.pexels.com/photos/159844/cellular-education-classroom-159844.jpeg", "description": "Empty modern classroom"}
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. Setup React + Vite + Tailwind + React Router. Install 'react-icons', 'aos', 'react-countup', 'lucide-react' (if needed for fallbacks).",
+    "2. Configure tailwind.config.js with the exact hex codes provided in 'colors'. Add 'Poppins' to the font family.",
+    "3. Add 'data-testid' to all interactive elements (buttons, links, form inputs) as per testing guidelines.",
+    "4. Do not use placeholder text for images; use the provided image URLs.",
+    "5. Use Framer Motion or standard React state for the sticky navbar and dropdowns.",
+    "6. Build a custom multi-page routing structure (Home, Courses, Languages, IT Courses, About, Faculty, Gallery, Contact).",
+    "7. Watermark Logo: Add a low-opacity graduation cap icon (using react-icons) fixed in the background of main content sections.",
+    "8. Use purely `.js` and `.jsx` files for React components as requested.",
+    "9. Use AOS.init() in the main App.js useEffect for scroll animations.",
+    "10. Ensure Golden hover effects (#D4AF37) are prominent on buttons, navigation links, and interactive cards."
+  ]
+}
