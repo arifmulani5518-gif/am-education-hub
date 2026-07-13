@@ -51,3 +51,12 @@ Without these vars the backend still saves the enquiry to Mongo and returns 200 
 - Analytics (PostHog is already loaded via index.html).
 - Multi-language toggle (Marathi/English).
 - Payment integration for direct enrollment fees.
+
+## Iteration 3 (this session)
+- Home hero: much larger + gold-gradient title, larger logo beside it, dark classroom bg + darker overlay.
+- Stats section: 4 animated cards (10,000+ students, 100+ courses, 50+ faculty, 24/7 online & offline).
+- About: enhanced institute description + 9 pillars grid (Quality Education, Experienced Mentors, Competitive Exam Prep, School Coaching, Language Courses, IT Courses, Student Success, Modern Teaching Methods, Personalized Mentorship).
+- Founder card simplified: premium photo card with floating "Arif Mulani · Founder & CEO" badge, followed by a concise 3-paragraph biography.
+- Footer socials trimmed to Instagram + WhatsApp (wa.me/919511719993). Instagram href placeholder — user to add profile later.
+- **NEW: `/admin` protected dashboard** — bcrypt-hashed env creds, 8h JWT (Authorization: Bearer …), searchable enquiry table, view-detail modal, WhatsApp quick-link, delete row. Endpoints: `POST /api/auth/login`, `GET /api/auth/me`, `GET /api/admin/contacts`, `GET /api/admin/enrollments`, `DELETE /api/admin/contacts/{id}`.
+- Credentials & change instructions in `/app/memory/test_credentials.md`.
