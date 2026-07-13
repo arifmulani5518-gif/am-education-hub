@@ -95,11 +95,27 @@ export const HERO_IMG = "https://images.unsplash.com/photo-1524178232363-1fb2b07
 export const FOUNDER = {
   name: "Arif Mulani",
   role: "Founder & Chief Executive Officer (CEO)",
-  bio: [
-    "Arif Mulani is an educator, mentor, entrepreneur, and lifelong learner dedicated to empowering students through quality education, career guidance, leadership, and innovation.",
-    "He has appeared twice for the UPSC Civil Services Interview and holds qualifications in Political Science & International Relations, Business Leadership & Management, Digital Marketing, Social Media Management, and Graphics & Content Creation.",
-    "His mission is to provide every student with the right guidance, confidence, and opportunities to achieve academic and professional success.",
+  intro: [
+    "Arif Mulani is an educator, mentor, entrepreneur, and visionary leader dedicated to transforming lives through quality education, innovation, and student-centric mentorship. As the Founder & CEO of AM Group of Education, he believes that education is the foundation for building confident individuals, responsible citizens, and future leaders.",
+    "Driven by a passion for empowering students, he has created an institution that combines academic excellence with practical learning, career guidance, personality development, and modern teaching methodologies. His vision is to make premium education accessible, affordable, and outcome-driven for every learner.",
   ],
+  qualifications: [
+    { icon: "🎓", text: "Post Graduate in Political Science & International Relations" },
+    { icon: "🎓", text: "Master of Business Leadership & Management" },
+    { icon: "🎓", text: "Master of Digital Marketing" },
+    { icon: "📱", text: "Social Media Management & Advertisement Expert" },
+    { icon: "🎨", text: "Master of Graphics & Content Creation" },
+  ],
+  civil: [
+    "Mr. Arif Mulani has successfully appeared twice for the UPSC Civil Services Examination Interview, one of India's most prestigious and challenging competitive examinations. His journey in Civil Services has strengthened his expertise in governance, leadership, strategic thinking, public administration, current affairs, discipline, and problem-solving.",
+    "The knowledge and experience gained through this journey enable him to mentor aspiring students with practical strategies, effective preparation techniques, and the confidence required to excel in competitive examinations and professional careers.",
+  ],
+  philosophy: "Education is not just about securing marks—it's about building confidence, developing character, inspiring innovation, and creating leaders who can positively transform society.",
+  vision: [
+    "Under the leadership of Arif Mulani, AM Group of Education is committed to nurturing students through a holistic learning environment that combines academic excellence, skill development, competitive exam preparation, language proficiency, and technology-driven education.",
+    "The institution strives to provide every student with personalized mentorship, modern learning resources, career guidance, and unwavering support, ensuring they achieve their highest potential and become confident, ethical, and future-ready individuals.",
+  ],
+  tagline: "Empowering Minds, Building Futures, Creating Leaders.",
 };
 
 export const ABOUT_PILLARS = [
