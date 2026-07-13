@@ -6,55 +6,55 @@ export default function Home() {
   return (
     <div>
       {/* HERO */}
-      <section className="relative min-h-[92vh] flex items-center" data-testid="hero-section">
-        <img src={HERO_IMG} alt="Students studying" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 hero-overlay" />
+      <section className="relative min-h-[94vh] flex items-center overflow-hidden" data-testid="hero-section">
+        <img src={HERO_IMG} alt="Modern classroom with engaged students" className="absolute inset-0 w-full h-full object-cover" />
+        {/* Dark, warm overlay for readability */}
+        <div className="absolute inset-0 bg-gradient-to-br from-brand-dark/90 via-brand-primary/70 to-brand-dark/90" />
+        <div className="absolute inset-0 bg-brand-ink/25" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32 w-full">
           <span className="kicker text-brand-gold" data-aos="fade-up">Learn Today, Lead Tomorrow</span>
 
-          <div className="mt-6 flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-10" data-aos="fade-up" data-aos-delay="100">
+          <div className="mt-6 flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-12" data-aos="fade-up" data-aos-delay="100">
             <img
               src={LOGO_SRC}
               alt="AM Group of Education Logo"
-              className="w-28 h-28 sm:w-32 sm:h-32 lg:w-40 lg:h-40 rounded-full ring-4 ring-brand-gold/70 shadow-2xl object-cover animate-float-slow shrink-0"
+              className="w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 rounded-full ring-[6px] ring-brand-gold/80 shadow-2xl object-cover animate-float-slow shrink-0"
             />
-            <h1 className="display-serif text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-extrabold text-white leading-[1.02] tracking-tight">
+            <h1 className="display-serif text-5xl sm:text-7xl lg:text-8xl xl:text-[7.5rem] font-extrabold text-white leading-[0.98] tracking-tight drop-shadow-2xl">
               Welcome to <br className="hidden sm:block" />
-              <span className="text-brand-gold">AM Group of Education</span>
+              <span className="bg-gradient-to-r from-brand-gold via-yellow-200 to-brand-gold bg-clip-text text-transparent">AM Group of Education</span>
             </h1>
           </div>
 
-          <p className="mt-8 text-lg lg:text-xl text-white/85 max-w-2xl" data-aos="fade-up" data-aos-delay="200">
-            One Institute for School Education, Competitive Exams, Languages & IT Skills — taught by mentors who care about your success.
+          <p className="mt-10 text-lg lg:text-2xl text-white/90 max-w-3xl leading-relaxed" data-aos="fade-up" data-aos-delay="200">
+            One Institute for School Education, Competitive Exams, Languages &amp; IT Skills — taught by mentors who genuinely care about your success.
           </p>
           <div className="mt-10 flex flex-wrap gap-4" data-aos="fade-up" data-aos-delay="300">
-            <Link to="/contact" className="btn-primary !text-base !px-9 !py-4" data-testid="hero-enroll-btn">Enroll Now <i className="fa-solid fa-arrow-right" /></Link>
-            <Link to="/contact" className="btn-outline !border-white !text-white hover:!bg-white hover:!text-brand-dark !text-base !px-9 !py-4" data-testid="hero-contact-btn">Contact Us</Link>
+            <Link to="/contact" className="btn-primary !text-base !px-10 !py-4" data-testid="hero-enroll-btn">Enroll Now <i className="fa-solid fa-arrow-right" /></Link>
+            <Link to="/contact" className="btn-outline !border-white !text-white hover:!bg-white hover:!text-brand-dark !text-base !px-10 !py-4" data-testid="hero-contact-btn">Contact Us</Link>
           </div>
         </div>
       </section>
 
-      {/* STATISTICS — immediately after hero */}
-      <section className="relative -mt-16 z-20 px-4 sm:px-6 lg:px-8" data-testid="stats-section">
-        <div className="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-6">
+      {/* STATISTICS — 4 cards immediately after hero */}
+      <section className="relative -mt-20 z-20 px-4 sm:px-6 lg:px-8" data-testid="stats-section">
+        <div className="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {STATS_HERO.map((s, i) => (
             <div
               key={s.label}
               data-aos="zoom-in-up"
-              data-aos-delay={i*120}
-              className="group relative overflow-hidden rounded-3xl bg-white border border-brand-line shadow-[0_25px_60px_-20px_rgba(78,52,46,.35)] p-8 lift"
+              data-aos-delay={i*100}
+              className="group relative overflow-hidden rounded-2xl bg-white border border-brand-line shadow-[0_25px_60px_-20px_rgba(78,52,46,.35)] p-5 sm:p-6 lift"
             >
-              <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-brand-gold/10 blur-2xl group-hover:bg-brand-gold/20 transition-colors" />
-              <div className="flex items-center gap-5 relative">
-                <span className="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-primary to-brand-dark text-brand-gold grid place-items-center shadow-lg">
-                  <i className={`fa-solid fa-${s.icon} text-2xl`} />
+              <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-brand-gold/10 blur-2xl group-hover:bg-brand-gold/25 transition-colors" />
+              <div className="relative">
+                <span className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-brand-primary to-brand-dark text-brand-gold grid place-items-center shadow-lg mb-3">
+                  <i className={`fa-solid fa-${s.icon} text-xl sm:text-2xl`} />
                 </span>
-                <div>
-                  <div className="display-serif text-4xl sm:text-5xl font-extrabold text-brand-dark leading-none">
-                    <CountUp end={s.value} duration={2.6} suffix={s.suffix} separator="," enableScrollSpy scrollSpyOnce />
-                  </div>
-                  <div className="text-xs sm:text-sm uppercase tracking-[0.25em] text-brand-mute mt-2 font-semibold">{s.label}</div>
+                <div className="display-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-dark leading-none">
+                  <CountUp end={s.value} duration={2.6} suffix={s.suffix} separator="," enableScrollSpy scrollSpyOnce />
                 </div>
+                <div className="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-brand-mute mt-2 font-semibold">{s.label}</div>
               </div>
             </div>
           ))}

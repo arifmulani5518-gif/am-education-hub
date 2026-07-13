@@ -1,11 +1,15 @@
 export const CONTACT = {
   phone: "+91 9511719993",
   email: "arifmulani5518@gmail.com",
+  whatsapp: "https://wa.me/919511719993",
+  instagram: "https://instagram.com/",
 };
 
 export const STATS_HERO = [
   { value: 10000, suffix: "+", label: "Students Enrolled", icon: "user-graduate" },
   { value: 100,   suffix: "+", label: "Courses Offered",   icon: "book-open" },
+  { value: 50,    suffix: "+", label: "Expert Faculty",    icon: "chalkboard-user" },
+  { value: 24,    suffix: "/7", label: "Online & Offline Learning", icon: "globe" },
 ];
 
 // Extra stats used on the About page
@@ -86,37 +90,26 @@ export const WHY_US = [
 export const LOGO_SRC = "/brand/logo.jpg";
 export const FOUNDER_SRC = "/brand/founder.jpg";
 
-export const HERO_IMG = "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1800&q=80";
+export const HERO_IMG = "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1920&q=85";
 
 export const FOUNDER = {
   name: "Arif Mulani",
   role: "Founder & Chief Executive Officer (CEO)",
   bio: [
     "Arif Mulani is an educator, mentor, entrepreneur, and lifelong learner dedicated to empowering students through quality education, career guidance, leadership, and innovation.",
-    "His vision is to build an institution where students not only achieve academic excellence but also develop confidence, communication skills, discipline, leadership qualities, and lifelong learning habits.",
+    "He has appeared twice for the UPSC Civil Services Interview and holds qualifications in Political Science & International Relations, Business Leadership & Management, Digital Marketing, Social Media Management, and Graphics & Content Creation.",
+    "His mission is to provide every student with the right guidance, confidence, and opportunities to achieve academic and professional success.",
   ],
-  qualifications: [
-    "Post Graduate in Political Science & International Relations",
-    "Master of Business Leadership & Management",
-    "Master of Digital Marketing",
-    "Social Media Management & Advertisement Expert",
-    "Master of Graphics & Content Creation",
-  ],
-  civil: [
-    "Mr. Arif Mulani has appeared twice for the UPSC Civil Services Examination Interview — one of India's most prestigious and competitive examinations.",
-    "His Civil Services preparation has given him extensive experience in strategic planning, governance, discipline, leadership, and effective learning methodologies.",
-    "These experiences now help him mentor students preparing for competitive examinations and professional careers.",
-  ],
-  philosophy: "Education is not just about securing marks — it's about building confidence, developing character, and creating leaders who can transform society.",
-  vision: [
-    "Academic Excellence",
-    "Student Success",
-    "Personalized Mentorship",
-    "Competitive Exam Preparation",
-    "Career Guidance",
-    "Skill Development",
-    "Personality Development",
-    "Modern Teaching Methods",
-  ],
-  quote: "Every student deserves the right mentor, the right opportunity, and the confidence to achieve greatness.",
 };
+
+export const ABOUT_PILLARS = [
+  { icon: "award",        title: "Quality Education",           desc: "Rigorous curriculum, structured revisions and outcome-focused teaching." },
+  { icon: "user-tie",     title: "Experienced Mentors",         desc: "Faculty from IITs, medical colleges and civil-services backgrounds." },
+  { icon: "trophy",       title: "Competitive Exam Preparation",desc: "Dedicated tracks for NEET, JEE, UPSC, MPSC and every government exam." },
+  { icon: "school",       title: "School Coaching",             desc: "SSC · CBSE · ICSE support for Classes 1 – 12 across core subjects." },
+  { icon: "language",     title: "Language Courses",            desc: "Arabic, French, German, Chinese, Russian, Japanese & Marathi programs." },
+  { icon: "laptop-code",  title: "IT Courses",                  desc: "C, C++, Java, HTML, CSS and JavaScript with hands-on projects." },
+  { icon: "medal",        title: "Student Success",             desc: "Thousands of alumni placed at premier institutes and workplaces." },
+  { icon: "chalkboard",   title: "Modern Teaching Methods",     desc: "Smart classrooms, live-recorded lectures and analytics-driven tests." },
+  { icon: "hands-holding-child", title: "Personalized Mentorship", desc: "One-on-one guidance and doubt sessions with every mentor." },
+];

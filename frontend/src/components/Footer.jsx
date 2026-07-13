@@ -46,23 +46,26 @@ export default function Footer() {
             <li className="flex items-start gap-3"><i className="fa-solid fa-envelope mt-1 text-brand-gold" /> <a href={`mailto:${CONTACT.email}`} className="hover:text-brand-gold break-all">{CONTACT.email}</a></li>
           </ul>
           <div className="flex items-center gap-3 mt-5">
-            {[
-              { i: "facebook-f", l: "Facebook" },
-              { i: "instagram", l: "Instagram" },
-              { i: "youtube", l: "YouTube" },
-              { i: "x-twitter", l: "X" },
-              { i: "linkedin-in", l: "LinkedIn" },
-            ].map((s) => (
-              <a
-                key={s.i}
-                href="#"
-                data-testid={`social-${s.l.toLowerCase()}`}
-                aria-label={s.l}
-                className="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-gold hover:text-brand-dark grid place-items-center transition-colors"
-              >
-                <i className={`fa-brands fa-${s.i}`} />
-              </a>
-            ))}
+            <a
+              href={CONTACT.whatsapp}
+              target="_blank"
+              rel="noreferrer"
+              data-testid="social-whatsapp"
+              aria-label="WhatsApp"
+              className="w-11 h-11 rounded-full bg-white/10 hover:bg-brand-gold hover:text-brand-dark grid place-items-center transition-all hover:-translate-y-0.5 hover:shadow-lg"
+            >
+              <i className="fa-brands fa-whatsapp text-lg" />
+            </a>
+            <a
+              href={CONTACT.instagram}
+              target="_blank"
+              rel="noreferrer"
+              data-testid="social-instagram"
+              aria-label="Instagram"
+              className="w-11 h-11 rounded-full bg-white/10 hover:bg-brand-gold hover:text-brand-dark grid place-items-center transition-all hover:-translate-y-0.5 hover:shadow-lg"
+            >
+              <i className="fa-brands fa-instagram text-lg" />
+            </a>
           </div>
         </div>
       </div>
