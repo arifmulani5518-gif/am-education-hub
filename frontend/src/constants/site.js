@@ -2,7 +2,7 @@ export const CONTACT = {
   phone: "+91 9511719993",
   email: "arifmulani5518@gmail.com",
   whatsapp: "https://wa.me/919511719993",
-  instagram: "https://instagram.com/",
+  instagram: "https://instagram.com/_arii_f",
 };
 
 export const STATS_HERO = [
