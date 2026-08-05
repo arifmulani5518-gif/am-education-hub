@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import AOS from "aos";
 import { Toaster } from "sonner";
 
+import SmoothScrollProvider from "@/components/SmoothScrollProvider";
 import Layout from "@/components/Layout";
 import Home from "@/pages/Home";
 import Courses from "@/pages/Courses";
@@ -22,7 +23,8 @@ function App() {
   return (
     <div className="App font-poppins">
       <Toaster richColors position="top-right" />
-      <BrowserRouter>
+      <SmoothScrollProvider>
+        <BrowserRouter>
         <Routes>
           <Route element={<Layout />}>
             <Route path="/" element={<Home />} />
@@ -36,6 +38,7 @@ function App() {
           </Route>
         </Routes>
       </BrowserRouter>
+      </SmoothScrollProvider>
     </div>
   );
 }
