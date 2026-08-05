@@ -18,11 +18,13 @@ export default function Home() {
             <img
               src={LOGO_SRC}
               alt="AM Group of Education Logo"
-              className="w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48 rounded-full ring-[6px] ring-brand-gold/80 shadow-2xl object-cover animate-float-slow shrink-0"
+              className="h-40 sm:h-48 lg:h-56 w-auto object-contain drop-shadow-2xl animate-float-slow shrink-0"
             />
             <h1 className="display-serif text-5xl sm:text-7xl lg:text-8xl xl:text-[7.5rem] font-extrabold text-white leading-[0.98] tracking-tight drop-shadow-2xl">
               Welcome to <br className="hidden sm:block" />
-              <span className="bg-gradient-to-r from-brand-gold via-yellow-200 to-brand-gold bg-clip-text text-transparent">AM Group of Education</span>
+              <span className="bg-gradient-to-r from-brand-gold via-yellow-200 to-brand-gold bg-clip-text text-transparent">AM Group</span>
+              <br />
+              <span className="bg-gradient-to-r from-brand-gold via-yellow-200 to-brand-gold bg-clip-text text-transparent">of Education</span>
             </h1>
           </div>
 

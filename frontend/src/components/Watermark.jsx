@@ -10,7 +10,7 @@ export default function Watermark() {
         <img
           src={LOGO_SRC}
           alt=""
-          className="w-[min(88vmin,900px)] h-[min(88vmin,900px)] rounded-full opacity-[0.05] object-cover select-none"
+          className="w-[min(88vmin,900px)] h-auto opacity-[0.05] object-contain select-none"
           draggable={false}
         />
       </div>

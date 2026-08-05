@@ -36,7 +36,7 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
         <Link to="/" className="flex items-center gap-3 group" data-testid="logo-link">
-          <img src={LOGO_SRC} alt="AM Group of Education" className="w-12 h-12 rounded-full object-cover ring-2 ring-brand-gold shadow-md group-hover:scale-105 transition-transform" />
+          <img src={LOGO_SRC} alt="AM Group of Education" className="h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform" />
           <div className="leading-tight hidden sm:block">
             <div className="display-serif text-lg font-bold text-brand-dark">AM Group</div>
             <div className="text-[10px] tracking-[0.2em] uppercase text-brand-light">of Education</div>

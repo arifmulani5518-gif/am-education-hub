@@ -13,7 +13,7 @@ export default function About() {
           src={LOGO_SRC}
           alt=""
           aria-hidden
-          className="pointer-events-none absolute -right-32 top-1/2 -translate-y-1/2 w-[520px] h-[520px] rounded-full opacity-[0.04] object-cover select-none hidden lg:block"
+          className="pointer-events-none absolute -right-32 top-1/2 -translate-y-1/2 w-[520px] h-auto opacity-[0.04] object-contain select-none hidden lg:block"
         />
 
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -76,7 +76,7 @@ export default function About() {
           src={LOGO_SRC}
           alt=""
           aria-hidden
-          className="pointer-events-none absolute -left-40 bottom-0 w-[560px] h-[560px] rounded-full opacity-[0.035] object-cover select-none hidden lg:block"
+          className="pointer-events-none absolute -left-40 bottom-0 w-[560px] h-auto opacity-[0.035] object-contain select-none hidden lg:block"
         />
         {/* Decorative gold accent */}
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[520px] h-[520px] rounded-full bg-brand-gold/10 blur-[120px] pointer-events-none" aria-hidden />
@@ -112,7 +112,7 @@ export default function About() {
                 </div>
                 {/* Signature line */}
                 <div className="mt-6 flex items-center gap-3">
-                  <img src={LOGO_SRC} alt="AM Group" className="w-10 h-10 rounded-full ring-2 ring-brand-gold object-cover" />
+                  <img src={LOGO_SRC} alt="AM Group" className="h-12 w-auto object-contain" />
                   <div>
                     <div className="text-[10px] uppercase tracking-widest text-brand-primary font-semibold">AM Group of Education</div>
                     <div className="text-sm text-brand-mute">Learn Today, Lead Tomorrow</div>

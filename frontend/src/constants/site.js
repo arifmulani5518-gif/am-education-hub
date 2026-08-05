@@ -87,7 +87,7 @@ export const WHY_US = [
   { icon: "handshake",  title: "Placement Assistance",desc: "Industry tie-ups, mock interviews and job referrals." },
 ];
 
-export const LOGO_SRC = "/brand/logo.jpg";
+export const LOGO_SRC = "/brand/logo.png";
 export const FOUNDER_SRC = "/brand/founder.jpg";
 
 export const HERO_IMG = "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1920&q=85";

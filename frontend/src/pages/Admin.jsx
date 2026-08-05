@@ -47,7 +47,7 @@ function LoginCard({ onSuccess }) {
     <div className="min-h-[80vh] grid place-items-center px-4">
       <div className="w-full max-w-md relative">
         <div className="absolute inset-x-0 -top-14 flex justify-center">
-          <img src={LOGO_SRC} alt="AM Group" className="w-24 h-24 rounded-full ring-4 ring-brand-gold shadow-xl object-cover bg-white" />
+          <img src={LOGO_SRC} alt="AM Group" className="h-24 w-auto object-contain drop-shadow-xl" />
         </div>
         <form
           onSubmit={submit}
