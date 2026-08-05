@@ -1,13 +1,15 @@
 import { useEffect } from "react";
 import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import AOS from "aos";
 import { Toaster } from "sonner";
 
 import SmoothScrollProvider from "@/components/SmoothScrollProvider";
 import Layout from "@/components/Layout";
 import Home from "@/pages/Home";
-import Courses from "@/pages/Courses";
+import SchoolCourses from "@/pages/SchoolCourses";
+import CompetitiveExams from "@/pages/CompetitiveExams";
+import GovernmentCourses from "@/pages/GovernmentCourses";
 import Languages from "@/pages/Languages";
 import ITCourses from "@/pages/ITCourses";
 import About from "@/pages/About";
@@ -28,7 +30,10 @@ function App() {
         <Routes>
           <Route element={<Layout />}>
             <Route path="/" element={<Home />} />
-            <Route path="/courses" element={<Courses />} />
+            <Route path="/school-courses" element={<SchoolCourses />} />
+            <Route path="/competitive-exams" element={<CompetitiveExams />} />
+            <Route path="/government-courses" element={<GovernmentCourses />} />
+            <Route path="/courses" element={<Navigate to="/school-courses" replace />} />
             <Route path="/languages" element={<Languages />} />
             <Route path="/it-courses" element={<ITCourses />} />
             <Route path="/about" element={<About />} />

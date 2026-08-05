@@ -1,0 +1,32 @@
+{
+  "summary": "Iteration 4 testing of AM Group of Education. Backend regression: all 15 pytest cases pass (root/smtp flag, contact POST + validation, admin JWT login, /auth/me, /api/admin/contacts, delete flow). Frontend: verified 8 nav links, /courses -> /school-courses redirect, board selector (SSC/CBSE/ICSE each rendering 12 subjects), All-Subjects button, 11/12 stream selector (6 subjects each for Science & Commerce), 6 CA stage cards, CTA sections on all course pages, /competitive-exams (2 competitive + 4 foundation cards), /government-courses (28 cards; Banking filter narrows to 4; all 28 cards have Learn More + Enquire Now which route to /contact), Languages & IT pages (7/6 cards with both buttons + CTA), /about founder photo renders (720px natural width) inside luxury card, removed routes /faculty /gallery /testimonials show 404 NotFound, mobile 400px menu opens with all 8 links and navigates, contact form submits successfully (success toast, persisted via backend). No console errors on any page.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [
+      {"component": "Contact page (AOS fade-left/fade-right)", "issue": "Horizontal scroll on 400px mobile: documentElement.scrollWidth=484 vs clientWidth=400. Root cause: the contact <form data-aos=\"fade-left\"> keeps its un-triggered AOS transform translate3d(100px,0,0) while below the fold, pushing its right edge to x=484. Add overflow-x-hidden on the section/body or use fade-up on mobile.", "selector": "[data-testid=\"contact-form\"]", "priority": "MEDIUM"},
+      {"component": "CompetitiveExams foundation cards", "issue": "The 4 foundation-card items have no Learn More / Enquire Now buttons, while the spec says every course card should have both (only competitive-card-0/1 have them).", "selector": "[data-testid^=\"foundation-card-\"]", "priority": "MEDIUM"}
+    ],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "Desktop navbar at 1280px (xl breakpoint)", "issues": ["Nav is extremely tight: 'Contact' link right edge x=1106.6 and 'Enroll Now' button left edge x=1109.1 — only ~2.5px gap. No overlap at 1280/1920, but any font/label change or zoom will collide. Consider reducing gap-6 or raising the desktop breakpoint padding."]}
+    ]
+  },
+  "test_report_links": ["/app/backend/tests/backend_test.py", "/app/test_reports/pytest/pytest_results.xml"],
+  "action_items": [
+    "Fix 400px horizontal scroll on /contact caused by untriggered AOS fade-left transform (add overflow-x-hidden or switch to fade-up on mobile).",
+    "Add Learn More + Enquire Now buttons to the 4 foundation cards on /competitive-exams for consistency with spec.",
+    "Optional: increase spacing between last nav link and Enroll Now button at 1280px."
+  ],
+  "critical_code_review_comments": [
+    "Languages.jsx / ITCourses.jsx duplicate the same card markup and button block (>10 lines each) — should reuse CourseCard or a shared card component instead of a third variant, which is also why their Learn More link was missing a data-testid.",
+    "Learn/Enquire buttons across Languages, ITCourses and CourseCard all just Link to /contact with no course context (no query param / prefill), so 'Enquire Now' loses which course the user clicked."
+  ],
+  "updated_files": ["/app/frontend/src/pages/Languages.jsx", "/app/frontend/src/pages/ITCourses.jsx"],
+  "success_rate": {"backend": "100%", "frontend": "92%"},
+  "seed_data_creation": "Backend tests created and deleted TEST_ prefixed contact/status docs; frontend form test created one contact record (TEST_QA_User / qa_iter4@example.com) via the public /api/contact endpoint.",
+  "should_call_test_agent_after_fix": false,
+  "should_main_agent_self_test": true,
+  "test_credentials": "arifmulani5518@gmail.com / AMGroup@2026 (admin, from /app/memory/test_credentials.md) — login works",
+  "context_for_next_testing_agent": "Backend suite is /app/backend/tests/backend_test.py (15 tests, all pass). I added data-testid to the previously untested Learn More links on Languages (language-learn-{name}) and IT Courses (it-learn-{name}). Govt card testids are title-slug based (govt-card-ibps-po plus -learn/-enquire suffixes). Only remaining open items: /contact mobile horizontal scroll (AOS transform) and missing CTA buttons on foundation cards.",
+  "rca_of_the_issue": "Mobile horizontal scroll on /contact: AOS elements retain their initial translate3d(100px,0,0) until scrolled into view; at 400px viewport the 368px-wide form shifted 116px right yields scrollWidth 484. Not present on other pages because their sections are overflow-hidden."
+}

@@ -4,7 +4,9 @@ import { LOGO_SRC } from "@/constants/site";
 
 const links = [
   { to: "/", label: "Home" },
-  { to: "/courses", label: "Courses" },
+  { to: "/school-courses", label: "School Courses" },
+  { to: "/competitive-exams", label: "Competitive Exams" },
+  { to: "/government-courses", label: "Government Courses" },
   { to: "/languages", label: "Languages" },
   { to: "/it-courses", label: "IT Courses" },
   { to: "/about", label: "About Us" },
@@ -43,7 +45,7 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-7">
+        <nav className="hidden xl:flex items-center gap-6">
           {links.map((l) => (
             <NavLink
               key={l.to}
@@ -51,7 +53,7 @@ export default function Navbar() {
               end={l.to === "/"}
               data-testid={`nav-link-${l.label.toLowerCase().replace(/\s+/g, "-")}`}
               className={({ isActive }) =>
-                `nav-link text-sm font-medium text-brand-ink hover:text-brand-primary transition-colors ${isActive ? "active text-brand-primary" : ""}`
+                `nav-link text-sm font-medium text-brand-ink hover:text-brand-primary transition-colors whitespace-nowrap ${isActive ? "active text-brand-primary" : ""}`
               }
             >
               {l.label}
@@ -59,15 +61,15 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden lg:block">
-          <Link to="/contact" className="btn-primary" data-testid="nav-enroll-btn">
+        <div className="hidden xl:block">
+          <Link to="/contact" className="btn-primary !px-5 !py-2.5 text-xs whitespace-nowrap" data-testid="nav-enroll-btn">
             Enroll Now <i className="fa-solid fa-arrow-right" />
           </Link>
         </div>
 
         <button
           data-testid="nav-mobile-toggle"
-          className="lg:hidden w-11 h-11 rounded-lg border border-brand-line bg-white text-brand-dark"
+          className="xl:hidden w-11 h-11 rounded-lg border border-brand-line bg-white text-brand-dark"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -75,7 +77,7 @@ export default function Navbar() {
         </button>
       </div>
 
-      <div className={`lg:hidden overflow-hidden transition-[max-height] duration-500 ${open ? "max-h-[640px]" : "max-h-0"}`}>
+      <div className={`xl:hidden overflow-hidden transition-[max-height] duration-500 ${open ? "max-h-[720px]" : "max-h-0"}`}>
         <div className="px-4 pb-6 pt-2 bg-white/95 backdrop-blur border-t border-brand-line">
           <ul className="flex flex-col">
             {links.map((l) => (
@@ -85,10 +87,11 @@ export default function Navbar() {
                   end={l.to === "/"}
                   data-testid={`mobile-nav-link-${l.label.toLowerCase().replace(/\s+/g, "-")}`}
                   className={({ isActive }) =>
-                    `block py-3 border-b border-brand-line/60 text-brand-ink ${isActive ? "text-brand-primary font-semibold" : ""}`
+                    `flex items-center justify-between py-4 border-b border-brand-line/60 text-brand-ink text-base ${isActive ? "text-brand-primary font-semibold" : ""}`
                   }
                 >
-                  {l.label}
+                  <span>{l.label}</span>
+                  <i className="fa-solid fa-chevron-right text-xs text-brand-mute" />
                 </NavLink>
               </li>
             ))}

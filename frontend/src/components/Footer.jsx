@@ -22,8 +22,10 @@ export default function Footer() {
           <h4 className="text-sm font-semibold tracking-widest uppercase text-brand-gold mb-4">Quick Links</h4>
           <ul className="space-y-2 text-sm">
             <li><Link to="/" className="hover:text-brand-gold transition-colors">Home</Link></li>
+            <li><Link to="/school-courses" className="hover:text-brand-gold transition-colors">School Courses</Link></li>
+            <li><Link to="/competitive-exams" className="hover:text-brand-gold transition-colors">Competitive Exams</Link></li>
+            <li><Link to="/government-courses" className="hover:text-brand-gold transition-colors">Government Courses</Link></li>
             <li><Link to="/about" className="hover:text-brand-gold transition-colors">About Us</Link></li>
-            <li><Link to="/courses" className="hover:text-brand-gold transition-colors">Courses</Link></li>
             <li><Link to="/contact" className="hover:text-brand-gold transition-colors">Contact</Link></li>
           </ul>
         </div>
@@ -31,9 +33,9 @@ export default function Footer() {
         <div>
           <h4 className="text-sm font-semibold tracking-widest uppercase text-brand-gold mb-4">Programs</h4>
           <ul className="space-y-2 text-sm">
-            <li><Link to="/courses" className="hover:text-brand-gold transition-colors">School Courses</Link></li>
-            <li><Link to="/courses" className="hover:text-brand-gold transition-colors">NEET / JEE</Link></li>
-            <li><Link to="/courses" className="hover:text-brand-gold transition-colors">UPSC / MPSC</Link></li>
+            <li><Link to="/school-courses" className="hover:text-brand-gold transition-colors">Classes 1 – 12</Link></li>
+            <li><Link to="/competitive-exams" className="hover:text-brand-gold transition-colors">NEET / JEE / Foundation</Link></li>
+            <li><Link to="/government-courses" className="hover:text-brand-gold transition-colors">UPSC / MPSC / SSC</Link></li>
             <li><Link to="/languages" className="hover:text-brand-gold transition-colors">Languages</Link></li>
             <li><Link to="/it-courses" className="hover:text-brand-gold transition-colors">IT Courses</Link></li>
           </ul>

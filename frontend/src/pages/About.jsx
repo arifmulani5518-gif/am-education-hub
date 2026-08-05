@@ -90,28 +90,40 @@ export default function About() {
 
           {/* HERO: photo + name/designation side by side */}
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-            {/* Full uncropped portrait */}
+            {/* Full uncropped portrait — luxury CEO card */}
             <div className="lg:col-span-6 order-1 lg:order-1" data-aos="fade-right">
-              <div className="relative mx-auto max-w-lg">
-                {/* Soft glow behind */}
-                <div className="absolute -inset-6 rounded-[40px] bg-gradient-to-br from-brand-gold/30 via-transparent to-brand-primary/25 blur-2xl pointer-events-none" aria-hidden />
-                {/* Elegant frame — no crop */}
-                <div className="relative">
-                  {/* Gold corner accents */}
-                  <span className="absolute -top-3 -left-3 w-14 h-14 border-t-4 border-l-4 border-brand-gold rounded-tl-2xl pointer-events-none" aria-hidden />
-                  <span className="absolute -bottom-3 -right-3 w-14 h-14 border-b-4 border-r-4 border-brand-gold rounded-br-2xl pointer-events-none" aria-hidden />
-                  {/* Photo — full, uncropped */}
-                  <img
-                    src={FOUNDER_SRC}
-                    alt={`${FOUNDER.name} — Founder & CEO of AM Group of Education`}
-                    className="w-full h-auto rounded-2xl shadow-[0_40px_100px_-30px_rgba(78,52,46,.55)] block select-none"
-                    style={{ imageRendering: "auto", filter: "contrast(1.05) saturate(1.06) brightness(1.02)" }}
-                    draggable={false}
-                    data-testid="founder-photo"
-                  />
+              <div className="relative mx-auto max-w-lg group">
+                {/* Beautiful radial background behind card */}
+                <div className="absolute -inset-10 -z-10 rounded-[48px] bg-[radial-gradient(circle_at_30%_30%,rgba(212,175,55,.35),transparent_60%),radial-gradient(circle_at_70%_80%,rgba(111,78,55,.25),transparent_60%)] blur-2xl" aria-hidden />
+
+                {/* Outer luxury gradient border ring */}
+                <div className="relative rounded-[32px] p-[3px] bg-gradient-to-br from-brand-gold via-brand-primary to-brand-dark shadow-[0_40px_100px_-30px_rgba(78,52,46,.55)] transition-transform duration-500 group-hover:-translate-y-2 group-hover:shadow-[0_50px_120px_-30px_rgba(212,175,55,.5)]">
+                  {/* Thin inner glow outline */}
+                  <div className="rounded-[29px] p-[2px] bg-gradient-to-tl from-brand-gold/40 via-transparent to-brand-gold/40">
+                    <div className="relative rounded-[27px] overflow-hidden bg-brand-cream">
+                      <img
+                        src={FOUNDER_SRC}
+                        alt={`${FOUNDER.name} — Founder & CEO of AM Group of Education`}
+                        className="w-full h-auto object-cover block select-none transition-transform duration-700 group-hover:scale-[1.02]"
+                        style={{ imageRendering: "auto", filter: "contrast(1.08) saturate(1.1) brightness(1.03)" }}
+                        draggable={false}
+                        data-testid="founder-photo"
+                      />
+                      {/* Subtle inner vignette for premium feel */}
+                      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,transparent_0%,transparent_55%,rgba(42,30,24,.25)_100%)]" />
+                      {/* Corner brand chip */}
+                      <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md border border-brand-gold/50 rounded-full pl-1 pr-3 py-1 flex items-center gap-2 shadow-md">
+                        <img src={LOGO_SRC} alt="" className="w-6 h-6 rounded-full object-contain" />
+                        <span className="text-[10px] font-semibold text-brand-primary uppercase tracking-widest">AM Group</span>
+                      </div>
+                      {/* Golden signature bar */}
+                      <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-brand-gold to-transparent" />
+                    </div>
+                  </div>
                 </div>
-                {/* Signature line */}
-                <div className="mt-6 flex items-center gap-3">
+
+                {/* Signature line beneath card */}
+                <div className="mt-6 flex items-center gap-3 justify-center">
                   <img src={LOGO_SRC} alt="AM Group" className="h-12 w-auto object-contain" />
                   <div>
                     <div className="text-[10px] uppercase tracking-widest text-brand-primary font-semibold">AM Group of Education</div>
