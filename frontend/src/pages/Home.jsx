@@ -70,8 +70,8 @@ export default function Home() {
             <div className="absolute -right-24 -bottom-24 w-[420px] h-[420px] rounded-full bg-brand-gold/10 blur-3xl" />
             <div className="lg:col-span-7 relative z-10" data-aos="fade-right">
               <span className="kicker">Premium Program</span>
-              <h2 className="display-serif mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-dark">Spoken English Classes</h2>
-              <p className="mt-3 text-brand-mute">Become Fluent &amp; Confident in English Communication.</p>
+              <h2 className="display-serif mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-dark">Experienced and Qualified Teachers</h2>
+              <p className="mt-3 text-brand-mute">Learn from experts who care.</p>
 
               <ul className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {["Basic to Advanced","Grammar","Vocabulary","Public Speaking","Interview Preparation","Personality Development"].map((f) => (
@@ -85,20 +85,14 @@ export default function Home() {
               </ul>
 
               <Link to="/contact" className="btn-primary mt-8" data-testid="spoken-english-join-btn">
-                Join Spoken English <i className="fa-solid fa-arrow-right" />
+                Meet Our Teachers <i className="fa-solid fa-arrow-right" />
               </Link>
             </div>
             <div className="lg:col-span-5 relative z-10" data-aos="fade-left">
-              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden">
-                <img alt="English class" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200&q=80" />
-                <div className="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur-md rounded-xl p-4 border border-brand-line">
-                  <div className="flex items-center gap-3">
-                    <span className="w-10 h-10 rounded-full bg-brand-primary text-white grid place-items-center"><i className="fa-solid fa-microphone" /></span>
-                    <div>
-                      <div className="font-semibold text-brand-dark text-sm">Live + Recorded Sessions</div>
-                      <div className="text-xs text-brand-mute">Speak with confidence in 90 days</div>
-                    </div>
-                  </div>
+              <div className="relative rounded-2xl overflow-hidden bg-brand-cream border border-brand-line shadow-[0_20px_60px_-25px_rgba(78,52,46,.5)]">
+                <img alt="Supercharge Your English — Online Course by AM Group of Education" className="w-full h-auto block" src="/brand/poster.jpg" />
+                <div className="absolute top-4 left-4 bg-brand-dark/90 backdrop-blur-md text-brand-gold rounded-full px-3 py-1 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-widest">
+                  <i className="fa-solid fa-microphone" /> Live Online Course
                 </div>
               </div>
             </div>
