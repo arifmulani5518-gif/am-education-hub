@@ -35,7 +35,7 @@ export default function Contact() {
     <div>
       <PageHeader title="Contact Us" subtitle="Talk to a counsellor today. We respond within 24 hours." crumb="Contact" />
 
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-white overflow-x-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-5 gap-10">
           {/* Info */}
           <div className="lg:col-span-2" data-aos="fade-right">

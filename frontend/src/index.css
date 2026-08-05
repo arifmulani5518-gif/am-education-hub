@@ -15,6 +15,7 @@ body {
     background-color: #FFFFFF;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
 }
 
 ::selection { background: #D4AF37; color: #2A1E18; }
