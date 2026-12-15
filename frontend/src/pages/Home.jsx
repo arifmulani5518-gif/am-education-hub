@@ -7,6 +7,14 @@ import { LineMask, KineticText, Rise } from "@/components/Motion";
 import Marquee from "@/components/Marquee";
 import spokenEnglishPoster from "@/assets/spoken-english-poster.jpg";
 
+<div className="max-w-5xl mx-auto px-4 pt-6 pb-8">
+  <img
+    src="/ARIFF.jpeg"
+    alt="AM Group of Education"
+    className="w-full h-auto rounded-2xl shadow-lg object-contain mx-auto"
+  />
+</div>
+
 const MANIFESTO = [
   {
     n: "01",
