@@ -6,6 +6,14 @@ import { STATS_HERO, WHY_US, HERO_IMG, LOGO_SRC } from "@/constants/site";
 import { LineMask, KineticText, Rise } from "@/components/Motion";
 import Marquee from "@/components/Marquee";
 
+<div className="max-w-5xl mx-auto px-4 pt-6 pb-8">
+  <img
+    src="/aapki-photo-ka-naam.jpg"
+    alt="AM Group of Education"
+    className="w-full h-auto rounded-2xl shadow-lg object-contain mx-auto"
+  />
+</div>
+
 const MANIFESTO = [
   {
     n: "01",
