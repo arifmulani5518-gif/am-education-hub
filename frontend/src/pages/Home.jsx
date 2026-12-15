@@ -8,7 +8,7 @@ import Marquee from "@/components/Marquee";
 
 <div className="max-w-5xl mx-auto px-4 pt-6 pb-8">
   <img
-    src="/aapki-photo-ka-naam.jpg"
+    src="/ARIFF.jpeg"
     alt="AM Group of Education"
     className="w-full h-auto rounded-2xl shadow-lg object-contain mx-auto"
   />
