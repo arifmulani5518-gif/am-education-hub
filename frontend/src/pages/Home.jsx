@@ -5,6 +5,7 @@ import CountUp from "react-countup";
 import { STATS_HERO, WHY_US, HERO_IMG, LOGO_SRC } from "@/constants/site";
 import { LineMask, KineticText, Rise } from "@/components/Motion";
 import Marquee from "@/components/Marquee";
+import spokenEnglishPoster from "@/assets/spoken-english-poster.jpg";
 
 <div className="max-w-5xl mx-auto px-4 pt-6 pb-8">
   <img
@@ -223,7 +224,7 @@ export default function Home() {
                 transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                 className="relative rounded-2xl overflow-hidden bg-brand-cream border border-brand-line shadow-[0_20px_60px_-25px_rgba(78,52,46,.5)]"
               >
-                <img alt="Supercharge Your English — Online Course by AM Group of Education" className="w-full h-auto block" src="/brand/poster.jpg" />
+                <img alt="Supercharge Your English — Online Course by AM Group of Education" className="w-full h-auto block" src={spokenEnglishPoster} />
                 {/* Spotlight overlay */}
                 <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,transparent_0%,transparent_45%,rgba(42,30,24,.35)_100%)]" />
                 <div className="absolute top-4 left-4 bg-brand-dark/90 backdrop-blur-md text-brand-gold rounded-full px-3 py-1 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-widest">
@@ -235,10 +236,22 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16">
+        <img
+          src="/brand/founder-home.jpg"
+          alt="Arif Mulani, Founder and CEO of AM Group of Education, at his desk"
+          width={1280}
+          height={720}
+          loading="lazy"
+          decoding="async"
+          className="block w-full h-auto rounded-3xl object-contain shadow-md"
+        />
+      </div>
+
       {/* ============================================================ */}
       {/* MANIFESTO — numbered chapters                                  */}
       {/* ============================================================ */}
-      <section className="relative py-28 bg-white overflow-hidden">
+      <section className="relative pt-14 sm:pt-20 pb-28 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between flex-wrap gap-4">
             <div>
