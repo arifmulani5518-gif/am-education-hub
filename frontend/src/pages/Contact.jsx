@@ -1,10 +1,7 @@
 import { useState } from "react";
-import axios from "axios";
 import { toast } from "sonner";
 import PageHeader from "@/components/PageHeader";
 import { CONTACT } from "@/constants/site";
-
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", phone: "", email: "", subject: "", course: "", message: "" });
@@ -12,23 +9,35 @@ export default function Contact() {
 
   const update = (k) => (e) => setForm({ ...form, [k]: e.target.value });
 
-  const submit = async (e) => {
+  const submit = (e) => {
     e.preventDefault();
     if (!form.name || !form.phone || !form.email || !form.message) {
       toast.error("Please fill in all required fields.");
       return;
     }
+
     setLoading(true);
-    try {
-      await axios.post(`${API}/contact`, form);
-      toast.success("Thank you! Your enquiry has been received. We'll contact you within 24 hours.");
-      setForm({ name: "", phone: "", email: "", subject: "", course: "", message: "" });
-    } catch (err) {
-      const detail = err?.response?.data?.detail;
-      toast.error(typeof detail === "string" ? detail : "Failed to send. Please try again.");
-    } finally {
-      setLoading(false);
-    }
+    const dateTime = new Date().toLocaleString("en-IN", {
+      dateStyle: "medium",
+      timeStyle: "short",
+    });
+
+    const whatsappText =
+      `*New Enquiry - AM Group of Education*\n\n` +
+      `*Name:* ${form.name}\n` +
+      `*Phone:* ${form.phone}\n` +
+      `*Email:* ${form.email}\n` +
+      `*Subject:* ${form.subject || "N/A"}\n` +
+      `*Course:* ${form.course || "Not Selected"}\n` +
+      `*Message:* ${form.message}\n` +
+      `*Date & Time:* ${dateTime}`;
+
+    const whatsappUrl = `https://wa.me/918390860276?text=${encodeURIComponent(whatsappText)}`;
+
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    toast.success("Opening WhatsApp with your enquiry details!");
+    setForm({ name: "", phone: "", email: "", subject: "", course: "", message: "" });
+    setLoading(false);
   };
 
   return (
@@ -68,7 +77,7 @@ export default function Contact() {
 
             <div className="mt-8 rounded-2xl border border-brand-line bg-brand-dark text-white p-6">
               <div className="text-xs uppercase tracking-widest text-brand-gold font-semibold">Prefer WhatsApp?</div>
-              <p className="text-sm text-white/85 mt-2">Message us on <a href={`https://wa.me/${CONTACT.phone.replace(/\D/g,'')}`} target="_blank" rel="noreferrer" className="underline text-brand-gold">{CONTACT.phone}</a> and a counsellor will get back to you.</p>
+              <p className="text-sm text-white/85 mt-2">Message us on <a href="https://wa.me/918390860276" target="_blank" rel="noreferrer" className="underline text-brand-gold">{CONTACT.phone}</a> and a counsellor will get back to you.</p>
             </div>
           </div>
 
